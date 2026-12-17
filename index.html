@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8f5" />
+    <title>Learnly — Learning Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Learnly home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span>Learnly</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="nav-item active" href="#" data-view="Overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+          <span>Overview</span>
+        </a>
+        <a class="nav-item" href="#" data-view="My Courses">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/></svg>
+          <span>My Courses</span>
+        </a>
+        <a class="nav-item" href="#" data-view="Assignments">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-4"/><rect x="9" y="3" width="6" height="4" rx="2"/><path d="m8 13 2 2 5-5"/></svg>
+          <span>Assignments</span>
+        </a>
+        <a class="nav-item" href="#" data-view="Certificates">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8 14-1 7 5-3 5 3-1-7"/></svg>
+          <span>Certificates</span>
+        </a>
+        <a class="nav-item" href="#" data-view="Community">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Community</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a class="nav-item" href="#" data-view="Settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06-1.42 1.42-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21h-2v-.08A1.65 1.65 0 0 0 12.4 19a1.65 1.65 0 0 0-1.82.33l-.06.06-1.42-1.42.06-.06A1.65 1.65 0 0 0 9.5 16H9.4a1.65 1.65 0 0 0-1.51-1H8v-2h.08A1.65 1.65 0 0 0 10 12.4a1.65 1.65 0 0 0-.33-1.82l-.06-.06 1.42-1.42.06.06A1.65 1.65 0 0 0 12.4 9H13V8h2v.08A1.65 1.65 0 0 0 16 10a1.65 1.65 0 0 0 1.82-.33l.06-.06 1.42 1.42-.06.06A1.65 1.65 0 0 0 19 12.4V13h.08A1.65 1.65 0 0 0 21 14v2h-.08A1.65 1.65 0 0 0 19.4 15z"/></svg>
+          <span>Settings</span>
+        </a>
+        <button class="profile" type="button" aria-label="Open profile">
+          <span class="avatar">AK</span>
+          <span class="profile-copy"><strong>Alex Kim</strong><small>Student</small></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" type="button" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input type="search" placeholder="Search for courses, lessons..." />
+          <kbd>⌘ K</kbd>
+        </label>
+        <div class="top-actions">
+          <button class="icon-button" type="button" aria-label="Notifications">
+            <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg>
+            <span class="notification-dot"></span>
+          </button>
+          <button class="top-avatar" type="button" aria-label="Open profile">AK</button>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow">MONDAY, 17 DECEMBER</p>
+            <h1>Welcome back, Alex <span>👋</span></h1>
+          </div>
+          <button class="primary-button" type="button">
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+            Browse courses
+          </button>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="continue-section">
+            <div class="section-heading">
+              <h2>Continue learning</h2>
+              <a href="#">View all <span>→</span></a>
+            </div>
+
+            <article class="course-card featured">
+              <div class="course-art art-design">
+                <div class="art-window">
+                  <div class="art-toolbar"><i></i><i></i><i></i></div>
+                  <div class="art-canvas">
+                    <div class="shape shape-a"></div>
+                    <div class="shape shape-b"></div>
+                    <div class="shape shape-c"></div>
+                    <div class="shape shape-d"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="course-info">
+                <span class="course-tag">UI / UX DESIGN</span>
+                <h3>Mastering Visual Design</h3>
+                <p>Lesson 8 of 12 <span>•</span> 2h 35m left</p>
+                <div class="progress-row">
+                  <div class="progress-track"><span style="width:68%"></span></div>
+                  <strong>68%</strong>
+                </div>
+                <button class="continue-button" type="button">Continue lesson <span>→</span></button>
+              </div>
+            </article>
+
+            <article class="course-card compact">
+              <div class="course-art art-code">
+                <span>&lt;/&gt;</span>
+              </div>
+              <div class="course-info">
+                <span class="course-tag">DEVELOPMENT</span>
+                <h3>JavaScript Fundamentals</h3>
+                <p>Lesson 12 of 20 <span>•</span> 4h 10m left</p>
+                <div class="progress-row">
+                  <div class="progress-track"><span style="width:60%"></span></div>
+                  <strong>60%</strong>
+                </div>
+              </div>
+              <button class="round-arrow" type="button" aria-label="Continue JavaScript Fundamentals">→</button>
+            </article>
+
+            <article class="course-card compact">
+              <div class="course-art art-photo">
+                <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="53" cy="42" r="26"/><circle cx="53" cy="42" r="18" fill="#fff"/><path d="M18 82h64" stroke-width="8" stroke-linecap="round"/></svg>
+              </div>
+              <div class="course-info">
+                <span class="course-tag">PHOTOGRAPHY</span>
+                <h3>Digital Photography Basics</h3>
+                <p>Lesson 5 of 15 <span>•</span> 3h 20m left</p>
+                <div class="progress-row">
+                  <div class="progress-track"><span style="width:33%"></span></div>
+                  <strong>33%</strong>
+                </div>
+              </div>
+              <button class="round-arrow" type="button" aria-label="Continue Digital Photography Basics">→</button>
+            </article>
+          </section>
+
+          <aside class="insights">
+            <section class="card weekly-card">
+              <div class="section-heading">
+                <h2>Weekly activity</h2>
+                <button class="more-button" type="button" aria-label="More options">•••</button>
+              </div>
+              <div class="activity-total"><strong>12h 30m</strong><span>+2h 15m</span></div>
+              <div class="chart" aria-label="Weekly activity chart">
+                <div class="chart-grid"><i></i><i></i><i></i><i></i></div>
+                <div class="bars">
+                  <div><span style="height:38%"></span><small>M</small></div>
+                  <div><span style="height:57%"></span><small>T</small></div>
+                  <div><span class="active" style="height:82%"></span><small>W</small></div>
+                  <div><span style="height:48%"></span><small>T</small></div>
+                  <div><span style="height:68%"></span><small>F</small></div>
+                  <div><span style="height:42%"></span><small>S</small></div>
+                  <div><span style="height:28%"></span><small>S</small></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="card goals-card">
+              <div class="section-heading">
+                <h2>Learning goal</h2>
+                <button class="more-button" type="button" aria-label="More options">•••</button>
+              </div>
+              <div class="goal-ring">
+                <div class="ring">
+                  <svg viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-bg" cx="60" cy="60" r="48"/>
+                    <circle class="ring-value" cx="60" cy="60" r="48"/>
+                  </svg>
+                  <div><strong>75%</strong><small>completed</small></div>
+                </div>
+                <div class="goal-copy">
+                  <strong>6 of 8 lessons</strong>
+                  <p>2 lessons to reach your weekly goal</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="card deadline-card">
+              <div class="section-heading">
+                <h2>Upcoming deadline</h2>
+                <a href="#">View all</a>
+              </div>
+              <div class="deadline-row">
+                <time><strong>20</strong><small>DEC</small></time>
+                <div>
+                  <strong>Final project submission</strong>
+                  <p>Visual Design</p>
+                </div>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
